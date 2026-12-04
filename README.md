@@ -13,11 +13,13 @@ One JSON package describes the products, their options and the rules between the
 | [spec](https://github.com/openquoteformat/spec) | The specification, JSON schemas, examples, product profiles and conformance suite | CC BY 4.0 (text), CC0 (schemas, examples, tests) |
 | [tools](https://github.com/openquoteformat/tools) | Reference reader, validator and `oqf` command line, local viewer | AGPL-3.0 or commercial |
 | [agent-kit](https://github.com/openquoteformat/agent-kit) | Kit for AI agents that convert existing price lists into OQF | AGPL-3.0 or commercial |
+| [render-3d](https://github.com/openquoteformat/render-3d) | Procedural 3D preview and embeddable viewer plugin driven by a configured item | AGPL-3.0 or commercial |
 
 ## Where to start
 
 - Read the overview: [spec/guides/overview.md](https://github.com/openquoteformat/spec/blob/main/guides/overview.md)
 - Give the format to an AI: [spec/guides/ai-brief.md](https://github.com/openquoteformat/spec/blob/main/guides/ai-brief.md)
+- Try it now: [openquoteformat.org/viewer](https://openquoteformat.org/viewer/)
 - Validate a price list: `oqf validate <package>` ([tools](https://github.com/openquoteformat/tools))
 
 ## Implementing the format
