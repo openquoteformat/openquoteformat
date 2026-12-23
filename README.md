@@ -6,7 +6,7 @@ One JSON package describes the products, their options and the rules between the
 
 **Website: [openquoteformat.org](https://openquoteformat.org/)** · [en français](https://openquoteformat.org/fr/)
 
-> Status: **0.2 working draft**, with 0.3 (supplier order forms) in preparation. The format may still change before 1.0.
+> Status: **0.2 working draft**, with drafts of 0.3 (supplier order forms) and 0.4 (documents of a dealer). The format may still change before 1.0.
 
 ## Repositories
 
